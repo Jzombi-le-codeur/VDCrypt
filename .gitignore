@@ -4,3 +4,8 @@ datas
 table.json
 updates_futures.txt
 key.json
+target
+.gitignore
+.git
+encrypted_datas
+decrypted_datas
